@@ -14,6 +14,8 @@ Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universid
 
 ### Alejandro Morales
 
+<img src="https://github.com/IntroCompuMovil202210J/UWheels/blob/docs/wiki/img/profileAlejandroMorales.jpg?raw=true" alt="Alejandro Morales' profile" width="250"/>
+
 ¡Hola! Soy Alejandro Morales y estoy en séptimo semestre. Tengo experiencia en programación de aplicaciones Full-Stack con JavaFX, Python con Django y Tkinter. Me inclino por la programación Front-End, aprendizaje de máquina y aprendizaje profundo. Me gustan mucho las hamburguesas, odio la pizza con piña, le rezo a Bad Bunny, bailo hasta el himno y no creo en los fantasmas pero me asustan.
 
 ### Jessica Naizaque
