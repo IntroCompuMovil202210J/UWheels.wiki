@@ -20,4 +20,8 @@ Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universid
 
 ### Jessica Naizaque
 
+<img src="https://github.com/IntroCompuMovil202210J/UWheels/blob/docs/wiki/img/profileJessicaNaizaque.jpg?raw=true" alt="Jessica Naizaque' profile" width="250"/>
+
+¡Hola! Mi nombre es Jessica Naizaque y voy en séptimo semestre de Ingeniería de sistemas. Tengo un amplio interés en programación Back-End y desarrollo web. Me apasiona implementar sistemas de software funcional para la solución de diversos problemas. He trabajado con Java, PHP, C, C++, entre otros. Soy responsable, comprometida y siempre estoy dispuesta aprender y dar lo mejor de mí.
+
 ### David Suárez
