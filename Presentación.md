@@ -9,10 +9,9 @@ Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universid
 ### Johanna Bolívar
 
 ### Fabio Alejandro Camargo
+¡Hola! Soy Alejandro Camargo y estoy en noveno semestre. Tengo experiencia en programación de aplicaciones con JavaFX, Python con Tkinter. Me gusta mucho el backend,aúnque me llama bastante la atención el diseño y arquitectura de software. Me gusta la pasta, el café y la carnita asada. Mi tiempo libre lo gasto en aprender lo que sea(Soy bastante inquieto con eso).
 
 ### Camila Collante
-
-¡Hola! Soy estudiante de séptimo semestre de Ingeniería de Sistemas, con un especial interés en el desarrollo de software y desarrollo web. Me apasiona la implementación de distintos aplicativos con el fin de solucionar problemáticas de la sociedad. Tengo experiencia en distintos lenguajes de programación como: C, C++, R, Java, entre otros. Adicionalmente, he trabajado con bases de datos MySQL. Me caracterizo por tener la capacidad de tomar riesgos al realizar cosas nuevas y aprender de ellas.
 
 ### Alejandro Morales
 
