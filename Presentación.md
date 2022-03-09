@@ -25,3 +25,7 @@ Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universid
 ¡Hola! Mi nombre es Jessica Naizaque y voy en séptimo semestre de Ingeniería de sistemas. Tengo un amplio interés en programación Back-End y desarrollo web. Me apasiona implementar sistemas de software funcional para la solución de diversos problemas. He trabajado con Java, PHP, C, C++, entre otros. Soy responsable, comprometida y siempre estoy dispuesta aprender y dar lo mejor de mí.
 
 ### David Suárez
+
+<img src="https://github.com/IntroCompuMovil202210J/UWheels/blob/docs/wiki/img/profileDavidSuarez.jpg?raw=true" alt="David Suárez' profile" width="250"/>
+
+¡Hola! Mi nombre es David Suárez voy en noveno semestre de Ingeniería de sistemas. Tengo un gran interes en entender como funcionan los sistemas y de que modo pueden ser optimizados/mejorados con el buen uso de la tecnología,por otro lado me gusta trabajar con metodologías agiles junto con medidores de objetivos y rendimiento (OKR, KPI) , he trabajado con los lenguajes  Java, c++, c.
