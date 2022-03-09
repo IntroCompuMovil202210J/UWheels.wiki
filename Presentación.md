@@ -12,6 +12,8 @@ Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universid
 
 ### Camila Collante
 
+¡Hola! Soy estudiante de séptimo semestre de Ingeniería de Sistemas, con un especial interés en el desarrollo de software y desarrollo web. Me apasiona la implementación de distintos aplicativos con el fin de solucionar problemáticas de la sociedad. Tengo experiencia en distintos lenguajes de programación como: C, C++, R, Java, entre otros. Adicionalmente, he trabajado con bases de datos MySQL. Me caracterizo por tener la capacidad de tomar riesgos al realizar cosas nuevas y aprender de ellas.
+
 ### Alejandro Morales
 
 <img src="https://github.com/IntroCompuMovil202210J/UWheels/blob/docs/wiki/img/profileAlejandroMorales.jpg?raw=true" alt="Alejandro Morales' profile" width="250"/>
