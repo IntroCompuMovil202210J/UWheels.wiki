@@ -9,6 +9,9 @@ Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universid
 ### Johanna Bolívar
 
 ### Fabio Alejandro Camargo
+
+<img src="https://github.com/IntroCompuMovil202210J/UWheels/blob/docs/wiki/img/profileAlejandroCamargo.png?raw=true" alt=" David Suarez' profile" width="250"/>
+
 ¡Hola! Soy Alejandro Camargo y estoy en noveno semestre. Tengo experiencia en programación de aplicaciones con JavaFX, Python con Tkinter. Me gusta mucho el backend,aúnque me llama bastante la atención el diseño y arquitectura de software. Me gusta la pasta, el café y la carnita asada. Mi tiempo libre lo gasto en aprender lo que sea(Soy bastante inquieto con eso).
 
 ### Camila Collante
