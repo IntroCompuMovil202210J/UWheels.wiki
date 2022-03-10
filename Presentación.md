@@ -7,6 +7,9 @@ UWheels es una aplicación móvil que le permite a los usuarios acceder a soluci
 Somos ABMODEL, estudiantes de Ingeniería de Sistemas de la Pontificia Universidad Javeriana de Bogotá. Nuestros integrantes son:
 
 ### Johanna Bolívar
+<img src="https://github.com/IntroCompuMovil202210J/UWheels/blob/docs/wiki/img/profileJohannaBolívar.jpg?raw=true" alt=" Johanna Bolívar' profile" width="250"/>
+
+¡Hola! mi nombre es Johanna Bolívar y estoy en séptimo semestre de ingeniería de sistemas con disposición de aprendizaje, comprometida en las actividades propuestas. Tengo experiencia en programación de aplicaciones con el uso de JavaFX y flutter, me gusta la programación Front-End, los temas relacionados a la inteligencia artificial y su uso en el área de la salud. Me encanta la pizza con piña, ver películas y series y jugar videojuegos en su mayoría shooters.
 
 ### Fabio Alejandro Camargo
 
