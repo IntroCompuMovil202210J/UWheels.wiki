@@ -7,4 +7,6 @@ Para una mejor visualización abra la imagen en su navegador
 ## Historias de usuario
 ### Evolución
 <br>
-![image](https://user-images.githubusercontent.com/27304459/166949793-1b322d49-982a-488d-ac91-c8bd8f14b536.png)
+
+![image](https://user-images.githubusercontent.com/27304459/166950422-d9d6ceeb-2ec6-4f38-99a3-f90d49f11dd7.png)
+
